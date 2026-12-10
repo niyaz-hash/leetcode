@@ -10,6 +10,7 @@
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/niyaz-hash/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/niyaz-hash/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0443-string-compression](https://github.com/niyaz-hash/leetcode/tree/master/0443-string-compression) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/niyaz-hash/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Euclidean Algorithm
 |  |
@@ -36,6 +37,7 @@
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/niyaz-hash/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/niyaz-hash/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0443-string-compression](https://github.com/niyaz-hash/leetcode/tree/master/0443-string-compression) |
 ## Prefix Sum
 |  |
 | ------- |
