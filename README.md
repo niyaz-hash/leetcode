@@ -88,4 +88,12 @@
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/niyaz-hash/leetcode/tree/master/1004-max-consecutive-ones-iii) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/niyaz-hash/leetcode/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/niyaz-hash/leetcode/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
