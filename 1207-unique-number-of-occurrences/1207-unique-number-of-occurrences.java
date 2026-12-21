@@ -7,9 +7,8 @@ class Solution {
             count.put(n,count.getOrDefault(n,0) + 1);
 
         Set<Integer> st = new HashSet<>(count.values());
-        int[] ct = count.values().stream().mapToInt(Integer::intValue).toArray();
 
-        if (st.size() == ct.length)
+        if (st.size() == count.size())
             return true;
         return false;
     }
